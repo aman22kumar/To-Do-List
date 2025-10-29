@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Xitamin</title>
+    <style>
+        /* Reset + Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            color: #333;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #e6999cff, #be682eff);
+            color: #fff;
+            padding: 100px 20px 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Sections */
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            color: #f80b32ff;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .section p {
+            font-size: 17px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Team */
+        .team {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            text-align: center;
+            width: 250px;
+        }
+
+        .team-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        .team-member h4 {
+            margin-bottom: 5px;
+            color: #457b9d;
+        }
+
+        .team-member p {
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* Footer Base */
+footer.modern-footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 50px 20px 20px;
+}
+
+/* Footer Container */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top Section */
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* Branding */
+.footer-brand h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #b50000ff;
+}
+
+.footer-brand h2 span {
+  color: #ffffff;
+}
+
+.footer-tagline,
+.company-info,
+.cin-info {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #cccccc;
+}
+
+/* Links Section */
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+.link-column h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #b50000ff;
+}
+
+.link-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link-column li {
+  margin-bottom: 10px;
+}
+
+.link-column a {
+  text-decoration: none;
+  color: #cccccc;
+  transition: color 0.3s ease;
+}
+
+.link-column a:hover {
+  color: #ffffff;
+}
+
+/* Contact Section */
+.footer-contact h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #b50018ff;
+}
+
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.footer-contact a {
+  color: #cccccc;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: #ffffff;
+}
+
+.footer-contact i {
+  margin-right: 10px;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #cccccc;
+  margin-right: 15px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #b50000ff;
+}
+
+/* Divider */
+.footer-divider {
+  height: 1px;
+  background-color: #333333;
+  margin: 30px 0;
+}
+
+/* Bottom Section */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+.footer-bottom a {
+  color: #aaaaaa;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer-bottom a {
+    margin-left: 0;
+    margin-right: 15px;
+  }
+}
+
+        /* Base styles */
+.slider {
+  height: 100px; /* adjust based on logo size */
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #fff;
+}
+
+/* Container that slides */
+.slide-track {
+  display: flex;
+  width: calc(250px * 10); /* Adjust 250px based on logo width */
+  animation: scroll 20s linear infinite;
+}
+
+/* Individual slides */
+.slide {
+  height: 100px;
+  width: 250px; /* Adjust as needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide img {
+  max-height: 80%;
+  max-width: 80%;
+  object-fit: contain;
+}
+
+/* Animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* FontAwesome for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+/* Section Styling */
+.highlight-section {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #0a0a0aff, #060606ff);
+  color: white;
+  text-align: center;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Header */
+.section-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Grid Layout */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* Stat Item */
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Icon Box */
+.icon-box {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(241, 244, 244, 0.1); /* similar to Tailwind's bg-primary/10 */
+  color: #ed0c0cff; /* primary color */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+/* Stat Number */
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Plus Sign */
+.stat-number .plus {
+  color: #00adb5;
+}
+
+/* Label */
+.stat-label {
+  font-size: 0.875rem;
+  color: #0a0a0aff;
+}
+/*design*/
+/* Call-to-Action Section */
+.cta-section {
+  padding: 80px 20px;
+  background: linear-gradient(to right, #b54200ff, #f4af87ff); /* Customize your from-primary to-secondary colors */
+  color: white;
+  text-align: center;
+}
+
+/* Container */
+.cta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Content */
+.cta-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+
+/* Button */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  color: #e20909ff; /* match your primary */
+  padding: 12px 32px;
+  border-radius: 999px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* SVG Icon Styling */
+.arrow-icon {
+  width: 20px;
+  height: 20px;
+}
+
+
+
+
+    </style>
+</head>
+
+<!--Nev bar-->
+<header>
+ <nav class="navbar">
+    <div class="navbar-left">
+      <img src="c:\Users\chand\Downloads\Untitled design (12).png" alt="Xitaminnakuri Logo" class="logo" />
+    </div>
+      <div class="navbar-right">
+      <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+      <li><a href="careertips.html">Career Tips</a></li>
+      <li><a href="Our-Partners.html">Our-Partners</a></li>
+      <li><a href="https://xitaminnaukri.com/view-jobs/JobPortal.php">View-Jobs</a></li>
+      <li><a href="#">Menu</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+    
+  </nav>
+        
+      </div>
+    </header>
+    
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>About Xitaminnakuri</h1>
+        <p>Empowering innovation through technology and collaboration</p>
+    </section>
+<!---------------------------- partner companies  Logos ------------------------------------------ -->
+<div class="slider">
+  <div class="slide-track">
+    <div class="slide"><img src="company-logo/logo1.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo2.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo3.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo4.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo5.png" alt=""></div>
+    <!-- Duplicate for looping -->
+    <div class="slide"><img src="company-logo/logo1.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo2.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo3.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo4.png" alt=""></div>
+    <div class="slide"><img src="company-logo/logo5.png" alt=""></div>
+  </div>
+</div>
+
+<br><br><br><br>
+ 
+    <!-- About Us Section -->
+    <div class="container">
+        <section class="section">
+            <h2>Who We Are</h2>
+            <p>
+                Xitamin is a forward-thinking technology company dedicated to crafting cutting-edge solutions that drive digital transformation. Our mission is to empower businesses and individuals by providing scalable, secure, and intelligent tech services tailored to modern challenges.
+            </p>
+        </section>
+
+        <!-- What We Do -->
+        <section class="section">
+            <h2>What We Do</h2>
+            <p>
+                From web development and mobile apps to cloud infrastructure and AI-driven systems, Xitamin is your partner in building the future. We bring together design, development, and strategic consulting to turn ideas into real-world results.
+            </p>
+        </section>
+
+        <!-- Our Team -->
+        <section class="section">
+            <h2>Meet Our Team</h2>
+            <div class="team">
+                <div class="team-member">
+                    <img src="c:\Users\chand\Downloads\2.png" alt="Team Member">
+                    <h4>Priya Singh</h4>
+                    <p>MD & Founder</p>
+                </div>
+                <div class="team-member">
+                    <img src="c:\Users\chand\Downloads\3.png" alt="Team Member">
+                    <h4>Ankit Kumar Singh</h4>
+                    <p>Chief Executive Officer</p>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hero Section</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+   /* Navbar styles */
+  
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Sticky Full-Width Navbar */
+.navbar {
+  position: fixed;  
+  height: 80px;     /* Use 'fixed' for always visible navbar */
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #f8f9fa;
+  padding: 0px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Left side (logo) */
+.navbar-left .logo {
+  margin-top: 30px;
+  height: 250px;
+  max-width: 250px;
+ width: auto;
+}
+
+/* Right side (navigation links) */
+.navbar-right .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.navbar-right .nav-links li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar-right .nav-links li a:hover {
+  color: #ff5a5a;
+}
+
+/* Page content */
+.content {
+  padding: 20px;
+}
+
+
+    /* Core Layout */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-content h1 {
+    font-size: 3.5rem;
+  }
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(to right, #00adb5, #ff6b6b, #ffc300);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Paragraph */
+.hero-content p {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 768px;
+  margin: 0 auto 32px;
+}
+
+/* Button Container */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .hero-buttons {
+    flex-direction: row;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>
+          Over a Decade of Developing Future-Ready Organizations and Leaders through
+          <span class="gradient-text"> Experiential Learning</span>
+        </h1>
+        <p>
+          AI-enabled, human-centric, immersive learning solutions transforming talent in 20+ countries.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary">
+            Explore Our Story
+            <svg xmlns="http://www.w3.org/2000/svg" class="btn-icon" width="24" height="24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </button>
+          <a href="/contact" class="btn-secondary">
+            Contact Us
+            <svg xmlns="http://www.w3.org/2000/svg" class="btn-icon" width="24" height="24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
+
+    <section class="highlight-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>We are the World's Largest Experiential Tech Company</h2>
+    </div>
+
+    <div class="stats-grid">
+      <!-- Item 1 -->
+      <div class="stat-item">
+        <div class="icon-box">
+          <i class="fas fa-globe"></i>
+        </div>
+        <div class="stat-number">400<span class="plus">+</span></div>
+        <p class="stat-label">Global Customers</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="stat-item">
+        <div class="icon-box">
+          <i class="fas fa-brain"></i>
+        </div>
+        <div class="stat-number">100<span class="plus">+</span></div>
+        <p class="stat-label">Experiential Simulations</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="stat-item">
+        <div class="icon-box">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="stat-number">500<span class="plus">+</span></div>
+        <p class="stat-label">Facilitators & Coaches</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="stat-item">
+        <div class="icon-box">
+          <i class="fas fa-heart"></i>
+        </div>
+        <div class="stat-number">150<span class="plus">+</span></div>
+        <p class="stat-label">Employees Globally</p>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="stat-item">
+        <div class="icon-box">
+          <i class="fas fa-building"></i>
+        </div>
+        <div class="stat-number">20<span class="plus">+</span></div>
+        <p class="stat-label">Countries with Partners</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="cta-container">
+    <div class="cta-content">
+      <h2>Ready to Transform Your Organization?</h2>
+      <p>
+        Join leading organizations worldwide in building future-ready workforces through innovative learning solutions.
+      </p>
+      <button class="cta-button">
+        Get Started
+        <svg xmlns="http://www.w3.org/2000/svg" class="arrow-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+    <!------------------------------Footer Starting  Here  ------------------>
+<!-- ✅ Footer Starts Here -->
+<footer class="modern-footer">
+  <div class="footer-container">
+    <!-- Top Section -->
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h2>XITAMIN<span>NAUKRI.COM</span></h2>
+        <p class="footer-tagline">Your Career Partner</p>
+        <p class="company-info">An unit of Xitamin Solution Pvt. Ltd.</p>
+        <p class="cin-info">CIN: U93090BR2018PTC039359</p>
+      </div>
+      
+      <div class="footer-links">
+        <div class="link-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Companies</a></li>
+            <li><a href="views/wellcome_admin.php">admin</a></li>
+          </ul>
+        </div>
+        
+        <div class="link-column">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Career Tips</a></li>
+            <li><a href="#">Resume Builder</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-contact">
+        <h3>Get In Touch</h3>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> Patna, Bihar</li>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:enquiry@xitaminnaukri.com">enquiry@xitaminnaukri.com</a></li>
+          <li><i class="fas fa-phone"></i> <a href="tel:+919471092854">+91 8986015730</a></li>
+        </ul>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/share/1DXLyPm2o4/"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com/xitamin.naukri?igsh=bmMwMTVjdHNuNmlt"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/xitamin-naukri/"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Divider -->
+    <div class="footer-divider"></div>
+    
+    <!-- Bottom Section -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        <p>&copy; 2018–2025 Xitamin Naukri. All Rights Reserved.</p>
+      </div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
